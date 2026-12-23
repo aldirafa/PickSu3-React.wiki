@@ -1,0 +1,6 @@
+- [Beranda](Home)
+- [Panduan admin](Panduan-Admin)
+- [Panduan guru](Panduan-Guru)
+- [Panduan siswa](Panduan-Siswa)
+- [Instalasi sekolah](Instalasi-Sekolah)
+- [Arsitektur](Arsitektur)
